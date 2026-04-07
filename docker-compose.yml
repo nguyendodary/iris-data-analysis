@@ -1,0 +1,8 @@
+services:
+  iris-analysis:
+    build: .
+    image: iris-analysis:latest
+    volumes:
+      - ./output:/app/output
+    working_dir: /app
+    command: ["python", "iris_analysis.py", "output"]
